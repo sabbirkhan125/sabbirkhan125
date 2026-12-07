@@ -18,7 +18,7 @@ I currently work as a **Structural Products Engineer** at the Illinois Departmen
 | [**TALOS Wave Energy Converter**](https://sabbirkhan125.github.io/projects/wec.html) | Time-domain simulation of a multi-axis wave energy converter; PTO stiffness and layout studies | HydroChrono, WEC-Sim, Python |
 | [**EV Target Torque Verification**](https://sabbirkhan125.github.io/projects/ecocar.html) | Requirements and automated test harness for an EV torque command (EcoCAR EV Challenge) | MATLAB, Simulink, Simulink Test |
 | [**Rotating Bladed Disk Design**](https://sabbirkhan125.github.io/projects/bladed-disk.html) | Minimum-weight design with cyclic symmetry, parametric study and pre-stressed modal analysis | ANSYS Mechanical, DesignXplorer |
-| [**Cricket Helmet Liner Study**](https://sabbirkhan125.github.io/projects/helmet.html) | Modal and transient impact analysis of EPS foam liners (B.Sc. thesis) | SolidWorks, ANSYS |
+| [**Cricket Helmet Liner Study**](https://sabbirkhan125.github.io/projects/helmet.html) | Modal and transient impact analysis of EPS foam liners, validated against a lab vibration test (B.Sc. thesis) | SolidWorks, ANSYS |
 
 More projects on my **[portfolio site](https://sabbirkhan125.github.io)**.
 
