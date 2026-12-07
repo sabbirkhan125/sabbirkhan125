@@ -22,10 +22,13 @@ I currently work as a **Structural Products Engineer** at the Illinois Departmen
 
 More projects on my **[portfolio site](https://sabbirkhan125.github.io)**.
 
+### Code
+- [**fem-matlab-solvers**](https://github.com/sabbirkhan125/fem-matlab-solvers): readable MATLAB bar and truss finite element solvers, validated against exact solutions and ANSYS
+
 ### Tools
 **Simulation:** ANSYS Mechanical, COMSOL, HydroChrono, WEC-Sim, Capytaine
 **Programming:** Python, MATLAB, Simulink
 **CAD:** SolidWorks, Fusion 360, AutoCAD
 
 ### Contact
-📧 skhan143@hawk.illinoistech.edu · 💼 [LinkedIn](https://www.linkedin.com/in/sabbir-hossain-khan-6876b027a) · 🌐 [Portfolio](https://sabbirkhan125.github.io)
+📧 skhan143@hawk.illinoistech.edu · 💼 [LinkedIn](https://www.linkedin.com/in/sabbir-hossain-k-6876b027a) · 🌐 [Portfolio](https://sabbirkhan125.github.io)
