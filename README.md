@@ -24,7 +24,7 @@ I currently work as a **Structural Products Engineer** at the Illinois Departmen
 | [**TALOS Wave Energy Converter**](https://sabbirkhan125.github.io/projects/wec.html) | Hydrodynamic modeling of a multi-axis wave energy converter; set up PTO stiffness, damping and layout studies | HydroChrono, WEC-Sim, Python |
 | [**EV Target Torque Verification**](https://sabbirkhan125.github.io/projects/ecocar.html) | Requirements and automated test harness for an EV torque command (EcoCAR EV Challenge) | MATLAB, Simulink, Simulink Test |
 
-More projects on my **[portfolio site](https://sabbirkhan125.github.io)**.
+More projects on my **[portfolio site](https://sabbirkhan125.github.io)** and my **[Notion project gallery](https://warp-sweatpants-166.notion.site/8281fc017af98265a2a9011870e34ea8)**.
 
 ### Code
 - [**fem-matlab-solvers**](https://github.com/sabbirkhan125/fem-matlab-solvers): readable MATLAB bar and truss finite element solvers, validated against exact solutions and ANSYS
@@ -35,4 +35,4 @@ More projects on my **[portfolio site](https://sabbirkhan125.github.io)**.
 **CAD:** SolidWorks, Fusion 360, AutoCAD
 
 ### Contact
-📧 skhan143@hawk.illinoistech.edu · 💼 [LinkedIn](https://www.linkedin.com/in/sabbir-hossain-k-6876b027a) · 🌐 [Portfolio](https://sabbirkhan125.github.io)
+📧 skhan143@hawk.illinoistech.edu · 💼 [LinkedIn](https://www.linkedin.com/in/sabbir-hossain-k-6876b027a) · 🌐 [Portfolio](https://sabbirkhan125.github.io) · 🗂️ [Notion](https://warp-sweatpants-166.notion.site/8281fc017af98265a2a9011870e34ea8)
